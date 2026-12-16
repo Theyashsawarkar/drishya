@@ -9,3 +9,22 @@ logo = "assets/logo.svg"
 shloka = "रूपं दृश्यं लोचनं दृक् तद्दृश्यं दृक्तु मानसम् ।\nदृश्या धीवृत्तयः साक्षी दृगेव न तु दृश्यते ॥"
 shloka_meaning = "Form is what is seen and the eye the seer; the eye is seen by the mind, and the mind's movements by the witness, who is never seen."
 shloka_source = "Dṛg-Dṛśya-Viveka 1"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Videos from YouTube, your files or any link, on the keyboard."
+more = "drishya is a video player that starts fast: YouTube without an account, your own files or any stream, with resume, history, downloads and an up-next queue you edit like text."
+
+[[ideas]]
+title = "YouTube without an account"
+text = "Search and play without signing in."
+icon = "eye"
+
+[[ideas]]
+title = "Resume and history"
+text = "Every video picks up where you left it."
+icon = "live"
+
+[[ideas]]
+title = "Up next, edited like text"
+text = "Reorder or remove what comes next with vim keys."
+icon = "keys"
