@@ -28,3 +28,33 @@ icon = "live"
 title = "Up next, edited like text"
 text = "Reorder or remove what comes next with vim keys."
 icon = "keys"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh drishya /home/yash/.cache/vayu-tours/wt-pub/drishya); times in seconds
+[tour]
+len = 36
+label = "A 36 second tour of drishya: your videos, as a library, play it here, seek and pause by key"
+
+[[tour.chapters]]
+t = 0
+name = "drishya"
+keys = []
+
+[[tour.chapters]]
+t = 9.2
+name = "Your videos, as a library"
+keys = ["l", "↵"]
+
+[[tour.chapters]]
+t = 15.6
+name = "Play it here"
+keys = ["↵"]
+
+[[tour.chapters]]
+t = 21.6
+name = "Seek and pause by key"
+keys = [".", "p"]
+
+[[tour.chapters]]
+t = 31.8
+name = "Install"
+keys = []
