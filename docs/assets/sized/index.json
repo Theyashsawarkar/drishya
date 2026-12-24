@@ -1,0 +1,172 @@
+{
+"assets/screenshots/info.png@47d3001784": {
+"w": 1530,
+"h": 858,
+"avif": [
+"assets/sized/assets-screenshots-info-47d3001784-400.avif 400w",
+"assets/sized/assets-screenshots-info-47d3001784-600.avif 600w",
+"assets/sized/assets-screenshots-info-47d3001784-900.avif 900w",
+"assets/sized/assets-screenshots-info-47d3001784-1530.avif 1530w"
+],
+"webp": [
+"assets/sized/assets-screenshots-info-47d3001784-400.webp 400w",
+"assets/sized/assets-screenshots-info-47d3001784-600.webp 600w",
+"assets/sized/assets-screenshots-info-47d3001784-900.webp 900w",
+"assets/sized/assets-screenshots-info-47d3001784-1530.webp 1530w"
+],
+"files": [
+"assets/sized/assets-screenshots-info-47d3001784-400.avif",
+"assets/sized/assets-screenshots-info-47d3001784-400.webp",
+"assets/sized/assets-screenshots-info-47d3001784-600.avif",
+"assets/sized/assets-screenshots-info-47d3001784-600.webp",
+"assets/sized/assets-screenshots-info-47d3001784-900.avif",
+"assets/sized/assets-screenshots-info-47d3001784-900.webp",
+"assets/sized/assets-screenshots-info-47d3001784-1530.avif",
+"assets/sized/assets-screenshots-info-47d3001784-1530.webp"
+],
+"lq": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQAwCdASoYAA4APt1apkyopSOiMAgBEBuJaAAAW+mzBwaFhwB6hkAA99/sMLc97yBsobHmv9pkJOvAutk0F2q9xdnqB4r5bOowbj+AjIgjWM5dkDzvgq1jWvyc/eV8xWloE7NYhDhLxpLaZ9vwKYwFMszjJauP9adbDTgAAAA="
+},
+"assets/screenshots/library.png@2c301f0d77": {
+"w": 1530,
+"h": 858,
+"avif": [
+"assets/sized/assets-screenshots-library-2c301f0d77-400.avif 400w",
+"assets/sized/assets-screenshots-library-2c301f0d77-600.avif 600w",
+"assets/sized/assets-screenshots-library-2c301f0d77-900.avif 900w",
+"assets/sized/assets-screenshots-library-2c301f0d77-1530.avif 1530w"
+],
+"webp": [
+"assets/sized/assets-screenshots-library-2c301f0d77-400.webp 400w",
+"assets/sized/assets-screenshots-library-2c301f0d77-600.webp 600w",
+"assets/sized/assets-screenshots-library-2c301f0d77-900.webp 900w",
+"assets/sized/assets-screenshots-library-2c301f0d77-1530.webp 1530w"
+],
+"files": [
+"assets/sized/assets-screenshots-library-2c301f0d77-400.avif",
+"assets/sized/assets-screenshots-library-2c301f0d77-400.webp",
+"assets/sized/assets-screenshots-library-2c301f0d77-600.avif",
+"assets/sized/assets-screenshots-library-2c301f0d77-600.webp",
+"assets/sized/assets-screenshots-library-2c301f0d77-900.avif",
+"assets/sized/assets-screenshots-library-2c301f0d77-900.webp",
+"assets/sized/assets-screenshots-library-2c301f0d77-1530.avif",
+"assets/sized/assets-screenshots-library-2c301f0d77-1530.webp"
+],
+"lq": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoYAA4APt1cpkyopSOiMAgBEBuJZ2DrADdBUfLAH7QAAP7p/Tdk2Y79ahOhlmPGiNxblqq61gbHSFkZqnXs1pGAZLaLrdnUN9AteccAAAA="
+},
+"assets/screenshots/search.png@dd319d2f67": {
+"w": 1530,
+"h": 858,
+"avif": [
+"assets/sized/assets-screenshots-search-dd319d2f67-400.avif 400w",
+"assets/sized/assets-screenshots-search-dd319d2f67-600.avif 600w",
+"assets/sized/assets-screenshots-search-dd319d2f67-900.avif 900w",
+"assets/sized/assets-screenshots-search-dd319d2f67-1530.avif 1530w"
+],
+"webp": [
+"assets/sized/assets-screenshots-search-dd319d2f67-400.webp 400w",
+"assets/sized/assets-screenshots-search-dd319d2f67-600.webp 600w",
+"assets/sized/assets-screenshots-search-dd319d2f67-900.webp 900w",
+"assets/sized/assets-screenshots-search-dd319d2f67-1530.webp 1530w"
+],
+"files": [
+"assets/sized/assets-screenshots-search-dd319d2f67-400.avif",
+"assets/sized/assets-screenshots-search-dd319d2f67-400.webp",
+"assets/sized/assets-screenshots-search-dd319d2f67-600.avif",
+"assets/sized/assets-screenshots-search-dd319d2f67-600.webp",
+"assets/sized/assets-screenshots-search-dd319d2f67-900.avif",
+"assets/sized/assets-screenshots-search-dd319d2f67-900.webp",
+"assets/sized/assets-screenshots-search-dd319d2f67-1530.avif",
+"assets/sized/assets-screenshots-search-dd319d2f67-1530.webp"
+],
+"lq": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoYAA4APt1eqE0opSQiMAgBEBuJZQAAYYC4Kf43eDLk+YoAAP55NM/7dTB7ENtAtVXhiM6xDuud1m6tD1L2LdZRt7x0LCi7tfIbC5n/dCxpureKsVtxkfYGFEURcyxjKx87wuoPwAAAAA=="
+},
+"assets/screenshots/settings.png@ca5f672536": {
+"w": 1530,
+"h": 858,
+"avif": [
+"assets/sized/assets-screenshots-settings-ca5f672536-400.avif 400w",
+"assets/sized/assets-screenshots-settings-ca5f672536-600.avif 600w",
+"assets/sized/assets-screenshots-settings-ca5f672536-900.avif 900w",
+"assets/sized/assets-screenshots-settings-ca5f672536-1530.avif 1530w"
+],
+"webp": [
+"assets/sized/assets-screenshots-settings-ca5f672536-400.webp 400w",
+"assets/sized/assets-screenshots-settings-ca5f672536-600.webp 600w",
+"assets/sized/assets-screenshots-settings-ca5f672536-900.webp 900w",
+"assets/sized/assets-screenshots-settings-ca5f672536-1530.webp 1530w"
+],
+"files": [
+"assets/sized/assets-screenshots-settings-ca5f672536-400.avif",
+"assets/sized/assets-screenshots-settings-ca5f672536-400.webp",
+"assets/sized/assets-screenshots-settings-ca5f672536-600.avif",
+"assets/sized/assets-screenshots-settings-ca5f672536-600.webp",
+"assets/sized/assets-screenshots-settings-ca5f672536-900.avif",
+"assets/sized/assets-screenshots-settings-ca5f672536-900.webp",
+"assets/sized/assets-screenshots-settings-ca5f672536-1530.avif",
+"assets/sized/assets-screenshots-settings-ca5f672536-1530.webp"
+],
+"lq": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoYAA4APt1cpkyopSOiMAgBEBuJaACsACHfMVV7j5oZbkdwAPff7DC3Pe8gbKGx5r/aZCTrwLrZNBdqvcXZ6geK+WzqMG4laOlQqKZ4i4lxGGttKMvYx0HJ6COnETEL8EX3GQxWH2WoL0jJqZ7aA+XAJSzKHk667YcOwgAA"
+},
+"assets/screenshots/signin.png@cbc75da596": {
+"w": 1920,
+"h": 1080,
+"avif": [
+"assets/sized/assets-screenshots-signin-cbc75da596-400.avif 400w",
+"assets/sized/assets-screenshots-signin-cbc75da596-600.avif 600w",
+"assets/sized/assets-screenshots-signin-cbc75da596-900.avif 900w",
+"assets/sized/assets-screenshots-signin-cbc75da596-1600.avif 1600w",
+"assets/sized/assets-screenshots-signin-cbc75da596-1920.avif 1920w"
+],
+"webp": [
+"assets/sized/assets-screenshots-signin-cbc75da596-400.webp 400w",
+"assets/sized/assets-screenshots-signin-cbc75da596-600.webp 600w",
+"assets/sized/assets-screenshots-signin-cbc75da596-900.webp 900w",
+"assets/sized/assets-screenshots-signin-cbc75da596-1600.webp 1600w",
+"assets/sized/assets-screenshots-signin-cbc75da596-1920.webp 1920w"
+],
+"files": [
+"assets/sized/assets-screenshots-signin-cbc75da596-400.avif",
+"assets/sized/assets-screenshots-signin-cbc75da596-400.webp",
+"assets/sized/assets-screenshots-signin-cbc75da596-600.avif",
+"assets/sized/assets-screenshots-signin-cbc75da596-600.webp",
+"assets/sized/assets-screenshots-signin-cbc75da596-900.avif",
+"assets/sized/assets-screenshots-signin-cbc75da596-900.webp",
+"assets/sized/assets-screenshots-signin-cbc75da596-1600.avif",
+"assets/sized/assets-screenshots-signin-cbc75da596-1600.webp",
+"assets/sized/assets-screenshots-signin-cbc75da596-1920.avif",
+"assets/sized/assets-screenshots-signin-cbc75da596-1920.webp"
+],
+"lq": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAwCdASoYAA4APt1iqUyopiQiMAgBEBuJZwABHuj/WBBdI2fVwAD+/a19bQfjYKkbXuaQUCXZ2xlDv+wSnH0QXpZiQrFmS3rGysO1fcuvUoDoTNltBQAA"
+},
+"assets/tour/poster.webp@07f4adae4f": {
+"w": 1920,
+"h": 1080,
+"avif": [
+"assets/sized/assets-tour-poster-07f4adae4f-400.avif 400w",
+"assets/sized/assets-tour-poster-07f4adae4f-600.avif 600w",
+"assets/sized/assets-tour-poster-07f4adae4f-900.avif 900w",
+"assets/sized/assets-tour-poster-07f4adae4f-1600.avif 1600w",
+"assets/sized/assets-tour-poster-07f4adae4f-1920.avif 1920w"
+],
+"webp": [
+"assets/sized/assets-tour-poster-07f4adae4f-400.webp 400w",
+"assets/sized/assets-tour-poster-07f4adae4f-600.webp 600w",
+"assets/sized/assets-tour-poster-07f4adae4f-900.webp 900w",
+"assets/sized/assets-tour-poster-07f4adae4f-1600.webp 1600w",
+"assets/sized/assets-tour-poster-07f4adae4f-1920.webp 1920w"
+],
+"files": [
+"assets/sized/assets-tour-poster-07f4adae4f-400.avif",
+"assets/sized/assets-tour-poster-07f4adae4f-400.webp",
+"assets/sized/assets-tour-poster-07f4adae4f-600.avif",
+"assets/sized/assets-tour-poster-07f4adae4f-600.webp",
+"assets/sized/assets-tour-poster-07f4adae4f-900.avif",
+"assets/sized/assets-tour-poster-07f4adae4f-900.webp",
+"assets/sized/assets-tour-poster-07f4adae4f-1600.avif",
+"assets/sized/assets-tour-poster-07f4adae4f-1600.webp",
+"assets/sized/assets-tour-poster-07f4adae4f-1920.avif",
+"assets/sized/assets-tour-poster-07f4adae4f-1920.webp"
+],
+"lq": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYAA4APt1gp00opaOiMAgBEBuJZQAAXgwYjaQDcR3ieAAA/vGCURu0fIpQ6EOrXxvWqVrtWkm7phVjeYRZQFTVOP39p2/CTAIYaEf57GrnCVVgAAA="
+}
+}
